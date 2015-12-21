@@ -1,1 +1,51 @@
-Welcome to the Docs wiki!
+_This Wiki contains procedural documentation for the Girls of Steel FRC programmers._
+
+## Eclipse Help:
+
+* [[Programming Environment Set Up]]
+
+    Includes references to FIRST documents plus extra steps specific to our team.
+
+* [[Troubleshooting Build Problems]]
+
+    Solving problems with building projects.
+
+* [[Debug mode]]
+
+    Using debug mode in Eclipse to debug (especially robot problems, but really anything).
+
+## FRC Programming Help:
+
+* [Basics of FRC Commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
+
+    Help with programming commands.
+
+* [FRC API](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
+
+    All the javadoc for all of the FRC code.
+
+## Commit Messages / Comments Help:
+
+* [[How to Write Commit Messages]]
+
+    The information needed when committing code.
+
+## Git 
+* [Handy git flow chart](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/git-flowchart.png)
+
+    How to use git from Eclipse.
+
+* [[What's going on with git?]]
+
+    What's the story with all those magic keywords?
+
+* [[The magic of merging]]
+
+   What is merging, and how do you do it?
+
+* [[Problems, symptoms, and solutions]]
+
+    A page for problems you might run into, how to diagnose them, and how to solve them.  NOTE: ADD NEW ERROR MESSAGES WHEN YOU HAVE THEM.
+
+
+(more to come on merging, the history, undoing commits, etc, etc, in a bit.)
