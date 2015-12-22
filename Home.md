@@ -24,6 +24,10 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     All the javadoc for all of the FRC code.
 
+* [[Camera and Vision Processing]]
+
+    Notes on using computer vision to locate the reflective game markers
+
 ## Commit Messages / Comments Help:
 
 * [[How to Write Commit Messages]]
