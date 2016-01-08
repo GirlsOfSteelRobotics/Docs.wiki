@@ -11,7 +11,7 @@ Joseph Jackson
 
 1. Install Eclipse according to FRC directions
  * Follow these directions for installing Java, Eclipse, and the FRC plug-ins:  
-	https://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java
+	https://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java
 
 1. Install extra GitHub support in Eclipse
  1. Help > Install New Software…
