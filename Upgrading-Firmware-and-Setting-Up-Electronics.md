@@ -12,7 +12,7 @@
  1. Check the `Format Target` box if the image listed below it is newer than what's currently installed
  1. Full docs: https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio
 1. Install Java 8
- 1. Run <home-directory>/wpilib/tools/java-installer.jar (For example, C:\Users\jackson\wpilib\tools\)
+ 1. Run \<home-directory\>/wpilib/tools/java-installer.jar (For example, C:\Users\jackson\wpilib\tools\)
  1. Use `Already Downloaded` button
  1. Our flash drive has ejdk-8u6-fcs-b23-linux-arm-vfp-sflt-12_jun_2014.gz (and *.gz.md5) in the Electronics folder
  1. Enter the team number and press `Connect`
