@@ -13,6 +13,18 @@ Joseph Jackson
  * Follow these directions for installing Java, Eclipse, and the FRC plug-ins:  
 	https://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java
 
+1. [OPTIONAL] Install the Driver Station and other tools
+ * If you have a Windows computer, you can install the FRC Update to get:
+    * FRC Driver Station
+    * Smart Dashboard
+    * Wi-Fi Radio Utility
+    * RoboRIO Java Installer
+ * Instructions are here:
+	https://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-2016-update-suite-all-languages
+ * A team-specific serial number is required
+    * Ask a leader or mentor for the number
+    * Please don't put our serial number in a public document such as this wiki
+
 1. Set up Eclipse Perspectives
  1. In the upper right corner of Eclipse, find the buttons for the configured perspectives
  1. If you see "C/C++", right-click and Close the perspective
