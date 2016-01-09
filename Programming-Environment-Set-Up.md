@@ -26,6 +26,7 @@ Joseph Jackson
     * Please don't put our serial number in a public document such as this wiki
 
 1. Set up Eclipse Perspectives
+ 1. Start Eclipse if it's not already running
  1. In the upper right corner of Eclipse, find the buttons for the configured perspectives
  1. If you see "C/C++", right-click and Close the perspective
  1. Under the `Window` menu, choose `Open Perspective`, then `Other...`
