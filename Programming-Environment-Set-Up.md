@@ -13,15 +13,6 @@ Joseph Jackson
  * Follow these directions for installing Java, Eclipse, and the FRC plug-ins:  
 	https://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java
 
-1. Install extra GitHub support in Eclipse
- 1. Help > Install New Software…
- 1. In the "Work with:" pop-up, select "Luna - http://download.eclipse.org/releases/luna"
- 1. In the filter text box, enter "github" and press return
- 1. That should reveal a single package. Check the box in front of:  
-   Eclipse GitHub integration with task focused interface
- 1. Press Next a few times and then Finish to complete the installation
- 1. When prompted, restart Eclipse to enable the new software
-
 1. Set up Eclipse Perspectives
  1. In the upper right corner of Eclipse, find the buttons for the configured perspectives
  1. If you see "C/C++", right-click and Close the perspective
@@ -52,27 +43,6 @@ Joseph Jackson
 
  The above process created a "git" folder in your home directory, with a "2016GirlsOfSteel" folder under it. Each of the projects that were imported exist as a folder under the "2016GirlsOfSteel" folder.
 
-1. Fix build path errors
-
-  The project imported in the step above all show build errors. To fix this issue, create a temporary project based on the WPIlib templates. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.
-
- 1. Create a temporary FRC Java project
-    1. From the File menu, choose New...
-    1. In the submenu, choose Project (NOT Java Project!)
-    1. Open WPILib Robot Java Development
-    1. Select Example Robot Java Project
-    1. Click Next >
-    1. The Select Example Project to Create wizard opens
-    1. Choose GearsBot, click Next >
-    1. Enter the Project Name "temp"
-    1. Click Finish
-    1. All (or at least most) of the errors should disappear after a minute
- 1. Now delete the "temp" project:
-    1. Right-click on "temp" 
-    1. Select Delete from the pop-up menu
-    1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
-    1. Click OK
-
 1. Add a bookmark for the Javadocs
 
    The WPI library (WPIlib) comes with documentation for every class and method. The details can be a little thin in some places, but it's generally a great thing to have available. The Eclipse environment is already set up to enable access to the Javadocs for the library. (The older Netbeans environment required manual steps.)
@@ -81,3 +51,33 @@ Joseph Jackson
 
    The Javadocs are also published by WPI at the following URL for access via a web browser. I'd recommend adding it as a bookmark now so you have it handy:  
    <http://first.wpi.edu/FRC/roborio/release/docs/java/>
+
+1. [NO LONGER DOING THIS] ~~Install extra GitHub support in Eclipse~~
+ 1. ~~Help > Install New Software…~~
+ 1. ~~In the "Work with:" pop-up, select "Mars - http://download.eclipse.org/releases/mars"~~
+ 1. ~~In the filter text box, enter "github" and press return~~
+ 1. ~~That should reveal a single package. Check the box in front of:~~  
+   ~~Eclipse GitHub integration with task focused interface~~
+ 1. ~~Press Next a few times and then Finish to complete the installation~~
+ 1. ~~When prompted, restart Eclipse to enable the new software~~
+
+1. [THIS BUG WAS FIXED] ~~Fix build path errors~~
+
+  ~~The project imported in the step above all show build errors. To fix this issue, create a temporary project based on the WPIlib templates. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.~~
+
+ 1. ~~Create a temporary FRC Java project~~
+    1. ~~From the File menu, choose New...~~
+    1. ~~In the submenu, choose Project (NOT Java Project!)~~
+    1. ~~Open WPILib Robot Java Development~~
+    1. ~~Select Example Robot Java Project~~
+    1. ~~Click Next >~~
+    1. ~~The Select Example Project to Create wizard opens~~
+    1. ~~Choose GearsBot, click Next >~~
+    1. ~~Enter the Project Name "temp"~~
+    1. ~~Click Finish~~
+    1. ~~All (or at least most) of the errors should disappear after a minute~~
+ 1. ~~Now delete the "temp" project:~~
+    1. ~~Right-click on "temp" ~~
+    1. ~~Select Delete from the pop-up menu~~
+    1. ~~IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files~~
+    1. ~~Click OK~~
