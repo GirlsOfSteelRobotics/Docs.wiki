@@ -28,13 +28,16 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     Notes on using computer vision to locate the reflective game markers
 
-## Commit Messages / Comments Help:
+## Electronics Hardware Setup:
+* [[Upgrading Firmware and Setting Up Electronics]]
 
+    A checklist of steps to upgrade the firmware on the FRC electronics, set up the Wi-Fi radio, and program the CAN motor controllers.
+
+## Git 
 * [[How to Write Commit Messages]]
 
     The information needed when committing code.
 
-## Git 
 * [Handy git flow chart](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/git-flowchart.png)
 
     How to use git from Eclipse.
