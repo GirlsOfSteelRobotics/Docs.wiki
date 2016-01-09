@@ -1,6 +1,6 @@
 ## RoboRio
 1. Upgrade firmware
- 1. Connect with USB, visit 172.22.11.2, login with "admin"/"", firmware is in
+ 1. Connect with USB, visit http://172.22.11.2/, login with "admin"/"", firmware is in
     "\Program Files (x86)\National Instruments\Shared\Firmware\cRIO\76F2\"
  1. Full docs: https://wpilib.screenstepslive.com/s/4485/m/13503/l/273817-updating-your-roborio-firmware
 1. Install FRC image
