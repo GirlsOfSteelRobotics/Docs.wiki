@@ -10,5 +10,5 @@
 1. Install Java 8
  1. Run <home-directory>/wpilib/tools/java-installer.jar (For example, C:\Users\jackson\wpilib\tools\)
  1. Use `Already Downloaded` button
- 1. Our flash drive has ejdk-8u65-linux-arm-sflt.tar.gz (and *.tar.gz.md5) in the Electronics folder
+ 1. Our flash drive has ejdk-8u6-fcs-b23-linux-arm-vfp-sflt-12_jun_2014.gz (and *.gz.md5) in the Electronics folder
  1. Enter the team number and press `Connect`
