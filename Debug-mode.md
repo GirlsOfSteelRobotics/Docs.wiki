@@ -30,3 +30,9 @@ You can "step return" which, if you're in a function you've stepped into, execut
 ## Example use of the debugger
 
 For example, we had a problem on January 20 in that the robot was failing to initialize.  The Dashboard displayed a really obscure error message.  Reading more closely, the error message said (among other things) that an exception was being thrown at line 149 in one of the wpilib classes.  We opened the wpilib jar, found that file, and put a break point at that line (which was trying to load the robot class).  We then ran it in Debug mode, and stepped over the line after the execution paused on the break point.  The code still threw the exception (so the next executed line was in the catch block), but now we could expand the exception variable (the Throwable t in the catch block) and look at the "detail" field.  It showed us some additional notes that indicated that there was a problem with one of the Channels (in the first instance of the error we investigated, channel 29 didn't exist).  This helped us diagnose the problem as being with the whole channel mapping scheme overall, which I'm sure you guys fixed once I went home to have dinner.  ;-)
+
+## More information
+
+There's also an official FRC document on debugging. It covers a few details not included here (and vice-versa.)
+
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/242588-debugging-a-robot-program
