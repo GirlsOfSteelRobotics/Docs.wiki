@@ -28,7 +28,11 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     Notes on using computer vision to locate the reflective game markers
 
-## Electronics Hardware Setup:
+## Electronics Hardware:
+* [Status Light Quick Reference](https://wpilib.screenstepslive.com/s/4485/m/24166/l/144972-status-light-quick-reference)
+
+    What do all those blinky lights really mean? Find out here.
+
 * [[Upgrading Firmware and Setting Up Electronics]]
 
     A checklist of steps to upgrade the firmware on the FRC electronics, set up the Wi-Fi radio, and program the CAN motor controllers.
