@@ -25,3 +25,9 @@ https://wpilib.screenstepslive.com/s/4485/m/13503/l/305566-current-software-revi
  1. Our flash drive has ejdk-8u6-fcs-b23-linux-arm-vfp-sflt-12_jun_2014.gz (and *.gz.md5) in the Electronics folder
  1. Enter the team number and press `Connect`
  1. Full docs: https://wpilib.screenstepslive.com/s/4485/m/13503/l/288822-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only
+
+### Wi-Fi Radio
+
+1. Attach to the radio with an ethernet cable and disable your computer's Wi-Fi
+1. 
+1. Run 
