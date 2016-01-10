@@ -1,5 +1,7 @@
 ## 2016 Vision Updates
 
+Good news! The SimpleVision sample program is working again after installing all of the 2016 FRC updates.
+
 For the 2016 game, WPI has introduced a new tool for vision processing: the Graphically Represented Image Processing (GRIP) engine. Read over these documents to get started:
 
 * The official FRC documentation is a good starting point to see what the tool can do and how to use it:
