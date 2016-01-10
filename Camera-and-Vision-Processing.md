@@ -1,4 +1,17 @@
-Claire says: after 12/8, I have a bunch of links and documents regarding the camera and vision processing. I thought it might be better to share them with everyone rather than losing them in the mess of my desktop!  We don't have all the answers, yet, but given our goal to use the camera both in preseason and in the regular season, we should share information as we learn it.
+## 2016 Vision Updates
+
+For the 2016 game, WPI has introduced a new tool for vision processing: the Graphically Represented Image Processing (GRIP) engine. Read over these documents to get started:
+
+* The official FRC documentation is a good starting point to see what the tool can do and how to use it:
+https://wpilib.screenstepslive.com/s/4485/m/50711
+* Installers and documentation are available from the GRIP project site. See the links in:
+https://github.com/WPIRoboticsProjects/GRIP/blob/master/README.md
+* Sample images from the 2016 playing field have been released. Use them to experiment with GRIP:
+https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016
+
+## Introduction
+
+Claire says: after 12/8/15, I have a bunch of links and documents regarding the camera and vision processing. I thought it might be better to share them with everyone rather than losing them in the mess of my desktop!  We don't have all the answers, yet, but given our goal to use the camera both in preseason and in the regular season, we should share information as we learn it.
 
 There are really several tasks related to vision processing.  First, you need to hook up the camera and get information from it.  Then, you want to process the images in some useful way.
 
