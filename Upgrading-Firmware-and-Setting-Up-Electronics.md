@@ -28,6 +28,28 @@ https://wpilib.screenstepslive.com/s/4485/m/13503/l/305566-current-software-revi
 
 ### Wi-Fi Radio
 
-1. Attach to the radio with an ethernet cable and disable your computer's Wi-Fi
-1. 
-1. Run 
+After attending a competition, don't forget to reconfigure the radio for home use.
+
+1. To configure a D-Link or OM5P_AN for home use
+ 1. Download and run the installer for the latest version of the FRC Radio Configuration Utility from
+    https://usfirst.collab.net/sf/frs/do/listReleases/projects.wpilib/frs.frc_radio_configuration_utility
+ 1. Attach to the radio with an ethernet cable and optionally disable your computer's Wi-Fi
+   * If using a USB/Thunderbolt Ethernet adapter, you may need to reboot Windows
+ 1. Run the Utility located in "C:\Program Files (x86)\FRC Radio Configuration Utility\"
+ 1. Fill in the team number
+ 1. Set the appropriate radio type
+ 1. Leave the mode at "2.4GHz Access Point"
+
+1. [OPTIONAL] Rename Wi-Fi network
+ 1. Having multiple robots with the same Wi-Fi network name (SSID) is confusing, so rename as needed
+ 1. Access the administrative interface on the radio at http://10.35.04.1/
+ 1. Login with username "admin" and a blank password
+ 1. Click `Wireless Settings` on the left side
+ 1. Enter the new network name (e.g. "3504 PracticeBot")
+ 1. Click `Save Settings`
+
+1. To upgrade the firmware on OM5P_AN radio
+ 1. Use steps above to connect and run the FRC Radio Configuration Utility
+ 1. Power off the radio by pulling out the power cord
+ 1. Press the "Load Firmware" button
+ 1. When prompted, power the radio back on
