@@ -9,6 +9,8 @@ https://github.com/WPIRoboticsProjects/GRIP/blob/master/README.md
 * Sample images from the 2016 playing field have been released. Use them to experiment with GRIP:
 https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016
 
+**NOTE:** Development on GRIP is moving fast, so be sure to check back **very often** for new versions of the tool!
+
 ## Introduction
 
 Claire says: after 12/8/15, I have a bunch of links and documents regarding the camera and vision processing. I thought it might be better to share them with everyone rather than losing them in the mess of my desktop!  We don't have all the answers, yet, but given our goal to use the camera both in preseason and in the regular season, we should share information as we learn it.
