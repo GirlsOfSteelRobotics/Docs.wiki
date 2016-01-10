@@ -8,23 +8,37 @@ https://wpilib.screenstepslive.com/s/4485/m/13503/l/305566-current-software-revi
 
 ### RoboRio
 1. Upgrade firmware
- 1. Connect with USB, in Firefox/IE visit http://172.22.11.2/
+ 1. Connect to RoboRIO with USB
+ 1. In Firefox/IE visit http://172.22.11.2/
  1. Login with "admin" and blank password
  1. Click `Update Firmware` button
  1. Firmware is in
-    "\Program Files (x86)\National Instruments\Shared\Firmware\cRIO\76F2\"
- 1. Full docs: https://wpilib.screenstepslive.com/s/4485/m/13503/l/273817-updating-your-roborio-firmware
+    "C:\Program Files (x86)\National Instruments\Shared\Firmware\cRIO\76F2\"
 1. Install FRC image
  1. C:\Program Files (x86)\National Instruments\LabVIEW 2015\project\roboRIO Tool\roboRIO_ImagingTool.exe
  1. Assign team number if needed
  1. Check the `Format Target` box if the image listed below it is newer than what's currently installed
- 1. Full docs: https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio
 1. Install Java 8
  1. Run \<home-directory\>/wpilib/tools/java-installer.jar (For example, C:\Users\jackson\wpilib\tools\)
  1. Use `Already Downloaded` button
  1. Our flash drive has ejdk-8u6-fcs-b23-linux-arm-vfp-sflt-12_jun_2014.gz (and *.gz.md5) in the Electronics folder
  1. Enter the team number and press `Connect`
- 1. Full docs: https://wpilib.screenstepslive.com/s/4485/m/13503/l/288822-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only
+
+### PCM, PDP, and CAN Talons
+
+1. Upgrade firmware
+ 1. Connect to RoboRIO with USB
+ 1. In Firefox/IE visit http://172.22.11.2/
+ 1. Login with "admin" and blank password
+ 1. Select device to be checked or upgraded on left side
+ 1. If upgrade is needed, firmware files are in
+    "C:\Users\Public\Documents\FRC"
+1. Set CAN ID numbers
+ 1. Each CAN ID is preset to 0 at the factory
+ 1. If there are multiple devices of the same type (PCM, PDP, or Talon), each needs a unique ID
+ 1. Choose one, check the `Light Device LED` box, and press `Save`
+ 1. Locate the unit with the rapidly flashing light
+ 1. Enter the appropriate CAN ID (usually based on what's in the code) and press `Save`
 
 ### Wi-Fi Radio
 
