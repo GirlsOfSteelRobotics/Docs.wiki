@@ -76,3 +76,24 @@ Joseph Jackson
 
    The Javadocs are also published by WPI at the following URL for access via a web browser. I'd recommend adding it as a bookmark now so you have it handy:  
    <http://first.wpi.edu/FRC/roborio/release/docs/java/>
+
+1. Fix build path errors
+
+  The projects imported in the step above might all show build path errors. To fix this issue, create a temporary project based on the WPIlib templates. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.
+
+ 1. Create a temporary FRC Java project
+    1. From the File menu, choose New...
+    1. In the submenu, choose Project (NOT Java Project!)
+    1. Open WPILib Robot Java Development
+    1. Select Example Robot Java Project
+    1. Click Next >
+    1. The Select Example Project to Create wizard opens
+    1. Choose GearsBot, click Next >
+    1. Enter the Project Name "temp"
+    1. Click Finish
+    1. All (or at least most) of the errors should disappear after a minute
+ 1. Now delete the "temp" project:
+    1. Right-click on "temp" 
+    1. Select Delete from the pop-up menu
+    1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
+    1. Click OK
