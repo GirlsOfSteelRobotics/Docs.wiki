@@ -19,11 +19,13 @@ Joseph Jackson
     * Smart Dashboard
     * Wi-Fi Radio Utility
     * RoboRIO Java Installer
- * Instructions are here:
-	https://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-2016-update-suite-all-languages
+ * If a previous year's FRC Update was installed, go to Control Panel/Programs and Features to remove it
+ * Copy the installer from Joe's USB drive or download it from http://ni.com/download/cds/view/p/id/5773/lang/en
  * A team-specific serial number is required
     * Ask a leader or mentor for the number
     * Please don't put our serial number in a public document such as this wiki
+ * In case you need them, full instructions are here:
+	https://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-2016-update-suite-all-languages
 
 1. Set up Eclipse Perspectives
  1. Start Eclipse if it's not already running
