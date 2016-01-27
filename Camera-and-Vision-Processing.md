@@ -61,3 +61,5 @@ I think that the [Java code explanation from 2014](http://wpilib.screenstepslive
 Another example is [here](http://firstforge.wpi.edu/sf/docman/do/downloadDocument/projects.wpilib/docman.root/doc1304;jsessionid=7958D5C91682740F8C901580E895683C).  It talks more about LabView, but has some description of the API calls that we might use in processing.
 
 I also downloaded the [IMAQ Vision Concepts Manual from NI](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwia_Jevic_JAhVHJx4KHRAdC-4QFggdMAA&url=http%3A%2F%2Fwww.ni.com%2Fpdf%2Fmanuals%2F322916b.pdf&usg=AFQjCNEkcpGS5qbsfm6tEU-4kvp3yMb2qg&sig2=BycX9ShJNckUR_cOtzBUKQ), but it's 300 pages long, so I wouldn't try to read it top to bottom if I were you.  It might be a useful reference, though, on certain ideas in image processing.
+
+Link that might be helpful for switching between two cameras: http://www.chiefdelphi.com/forums/showthread.php?t=133202
