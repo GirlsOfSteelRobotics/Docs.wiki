@@ -36,6 +36,7 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 * [[Upgrading Firmware and Setting Up Electronics]]
 
     A checklist of steps to upgrade the firmware on the FRC electronics, set up the Wi-Fi radio, and program the CAN motor controllers.
+* [ Help with Nav board -- gyro](http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/)
 
 ## Git 
 * [[How to Write Commit Messages]]
