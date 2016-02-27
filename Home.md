@@ -51,9 +51,9 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     What's the story with all those magic keywords?
 
-* [[The magic of merging]]
+* [[Branches for parallel changes]]
 
-   What is merging, and how do you do it?
+   Using branches for parallel changes that aren't ready to integrate into the main project
 
 * [[Problems, symptoms, and solutions]]
 
