@@ -1,1 +1,0 @@
-A _merge conflict_ happens when you and someone else change the same thing at the same time. 
