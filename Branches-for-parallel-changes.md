@@ -11,8 +11,11 @@ Procedure for creating a new branch to house experimental work
 Working with a branch for the first time
 
 1. Use `Team > Pull` to obtain the new branch name
-1. Use `Team > Switch To > _branch-name_`
-1. Use `Team > Pull` to get the latest code associated with this branch
+1. Use `Team > Switch To > Other`
+1. Pick origin/_branch-name_ under Remote Tracking
+1. Press the `Checkout` button
+1. Press the `Checkout as New Local Branch` button
+1. Leave the defaults and press the `Finish` button
 
 Working with an established branch
 
