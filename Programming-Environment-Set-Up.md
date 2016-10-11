@@ -100,5 +100,5 @@ Joseph Jackson
     1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
     1. Click OK
 
-1. Install NavX navigation board support files
+1. [LATER] Install NavX navigation board support files
   1. http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
