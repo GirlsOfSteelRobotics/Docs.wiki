@@ -1,6 +1,13 @@
-## 2016 Vision Updates
+## Introduction
 
-Good news! The SimpleVision sample program is working again after installing all of the 2016 FRC updates.
+There are really several tasks related to vision processing.  First, you need to hook up the camera and get information from it.  Then, you want to process the images in some useful way.
+
+## Important Facts
+
+Here I will put lessons we've learned so far about camera and image processing.  If this gets long, it can get its own wiki page:
+* There needs to be a point light mounted RIGHT NEXT to the camera on the robot, or the reflectance on the tape is not visible.  
+
+## 2016 Vision Updates
 
 For the 2016 game, WPI has introduced a new tool for vision processing: the Graphically Represented Image Processing (GRIP) engine. Read over these documents to get started:
 
@@ -12,17 +19,6 @@ https://github.com/WPIRoboticsProjects/GRIP/blob/master/README.md
 https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016
 
 **NOTE:** Development on GRIP is moving fast, so be sure to check back **very often** for new versions of the tool!
-
-## Introduction
-
-Claire says: after 12/8/15, I have a bunch of links and documents regarding the camera and vision processing. I thought it might be better to share them with everyone rather than losing them in the mess of my desktop!  We don't have all the answers, yet, but given our goal to use the camera both in preseason and in the regular season, we should share information as we learn it.
-
-There are really several tasks related to vision processing.  First, you need to hook up the camera and get information from it.  Then, you want to process the images in some useful way.
-
-## Important Facts
-
-Here I will put lessons we've learned so far about camera and image processing.  If this gets long, it can get its own wiki page:
-* There needs to be a point light mounted RIGHT NEXT to the camera on the robot, or the reflectance on the tape is not visible.  
 
 ## Example Eclipse projects
 
@@ -62,4 +58,11 @@ Another example is [here](http://firstforge.wpi.edu/sf/docman/do/downloadDocumen
 
 I also downloaded the [IMAQ Vision Concepts Manual from NI](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwia_Jevic_JAhVHJx4KHRAdC-4QFggdMAA&url=http%3A%2F%2Fwww.ni.com%2Fpdf%2Fmanuals%2F322916b.pdf&usg=AFQjCNEkcpGS5qbsfm6tEU-4kvp3yMb2qg&sig2=BycX9ShJNckUR_cOtzBUKQ), but it's 300 pages long, so I wouldn't try to read it top to bottom if I were you.  It might be a useful reference, though, on certain ideas in image processing.
 
-Link that might be helpful for switching between two cameras: http://www.chiefdelphi.com/forums/showthread.php?t=133202
+## Switching between two cameras
+
+We implemented a mechanism for switching between a front-mounted camera and back-mounted camera for Byte/Bug. See the Camera subsystem in our [2016 robot code](https://github.com/GirlsOfSteelRobotics/2016GirlsOfSteel/tree/master/Neohuman_Assassination_Golem)
+
+## Pixy Cam
+
+Pixy Cam is an Arduino-like computer and camera all mounted on one small board. It does a reasonable job of object recognition based on its hue. To read more about it and set up a demo on our Pixy, see this [CMUcam website](http://cmucam.org/projects/cmucam5/wiki/Hooking_up_Pixy_to_a_Microcontroller_(like_an_Arduino)) or the manufacturer's web site http://charmedlabs.com/.
+
