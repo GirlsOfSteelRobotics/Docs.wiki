@@ -17,7 +17,8 @@ https://wpilib.screenstepslive.com/s/4485/m/50711
 https://github.com/WPIRoboticsProjects/GRIP/blob/master/README.md
 * Sample images from the 2016 playing field have been released. Use them to experiment with GRIP:
 https://usfirst.collab.net/sf/frs/do/viewRelease/projects.wpilib/frs.2016_field_images.vision_target_images_for_2016
-* Sample images from 2016 are also available locally: https://github.com/GirlsOfSteelRobotics/Docs/RealFullField.zip
+* Sample images from 2016 are also available locally: https://github.com/GirlsOfSteelRobotics/Docs/blob/master/RealFullField.zip
+
 **NOTE:** Development on GRIP is moving fast, so be sure to check back **very often** for new versions of the tool!
 
 ## Example Eclipse projects
