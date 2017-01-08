@@ -7,9 +7,10 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
 * Install Windows 10 Enterprise
   * Joe can provide an installation ISO deployed to a USB drive
   * The initial user should be "Girls of Steel" with the standard laptop password and no hint
-  * Connect to a CMU wireless network or to a VPN that provides equivalent access
   * Activate Windows (once every 120 days) http://www.cmu.edu/computing/software/all/windows/activate.html
+    * Must connect to a CMU wireless network or to a VPN that provides equivalent access
   * Set the timezone to US/Eastern
+  * Task bar: Remove Cortana and Store, add Command Prompt (cmd), Settings, Control Panel, and items installed below
 
 * Install Firefox http://firefox.com/
   * Add bookmarks for important resources on the Bookmarks Bar
@@ -17,7 +18,7 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
     * FRC Javadocs http://first.wpi.edu/FRC/roborio/release/docs/java/
     * FRC Screensteps https://wpilib.screenstepslive.com/s/4485
 
-* Install Silverlight for the RoboRIO web interface https://microsoft.com/silverlight/
+* Install Silverlight, needed for the RoboRIO web interface https://microsoft.com/silverlight/
 
 * Install the GitHub desktop application for Mac or Windows
   * https://desktop.github.com/
