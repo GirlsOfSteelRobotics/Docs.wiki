@@ -14,7 +14,7 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
   * Task bar: Remove Cortana and Store, add Command Prompt (cmd), Settings, Control Panel, and items installed below
 
 * Install Firefox http://firefox.com/
-  * Add bookmarks for important resources on the Bookmarks Bar
+  * Add bookmarks to the Bookmarks Toolbar for important resources
     * GitHub http://github.com/GirlsOfSteelRobotics/Docs/wiki
     * FRC Javadocs http://first.wpi.edu/FRC/roborio/release/docs/java/
     * FRC Screensteps https://wpilib.screenstepslive.com/s/4485
@@ -33,5 +33,6 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
 * Install the Eclipse integrated development environment (IDE)
   * NOTE: You must select "Eclipse IDE for Java Developers" to get the properly customized package
   * http://www.eclipse.org/downloads/packages/
+  * Run it the first time, setting the default workspace and disabling future prompts for it
 
 * Continue on to the Programmer Setup page for further directions
