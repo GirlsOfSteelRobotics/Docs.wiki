@@ -10,6 +10,7 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
   * Activate Windows (once every 120 days) http://www.cmu.edu/computing/software/all/windows/activate.html
     * Must connect to a CMU wireless network or to a VPN that provides equivalent access
   * Set the timezone to US/Eastern
+  * Set the 3504 background image
   * Task bar: Remove Cortana and Store, add Command Prompt (cmd), Settings, Control Panel, and items installed below
 
 * Install Firefox http://firefox.com/
