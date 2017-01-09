@@ -24,6 +24,7 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
 * Install the GitHub desktop application for Mac or Windows
   * https://desktop.github.com/
   * On Windows, this includes the Git Shell, a very useful troubleshooting tool for Git experts
+  * Cancel out of the first-run setup for now
 
 * Install the Java SE Development Kit
   * NOTE: The Java Runtime Environment isn't enough! We need the full JDK to write Java programs.
