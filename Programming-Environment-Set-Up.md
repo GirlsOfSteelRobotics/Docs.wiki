@@ -13,6 +13,11 @@ Joseph Jackson
  * Follow these directions for installing Java, Eclipse, and the FRC plug-ins:  
 	https://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java
 
+1. Install support files from Cross The Road Electronics (for Talon SRX)
+ * Download the CTRE Toolsuite Installer for Windows or CTRE Toolsuite Package (non-installer, ZIP file) for Mac
+        http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources
+ * When installing, de-select the Hero C# option, leaving Lifeboat and the roboRIO-FRC options enabled
+
 1. [OPTIONAL] Install the Driver Station and other tools
  * If you have a Windows computer, you can install the FRC Update to get:
     * FRC Driver Station
