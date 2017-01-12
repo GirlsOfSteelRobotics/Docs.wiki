@@ -15,9 +15,17 @@ https://wpilib.screenstepslive.com/s/4485/m/13503/l/305566-current-software-revi
  1. Firmware is in
     "C:\Program Files (x86)\National Instruments\Shared\Firmware\cRIO\76F2\"
 1. Install FRC image
- 1. C:\Program Files (x86)\National Instruments\LabVIEW 2015\project\roboRIO Tool\roboRIO_ImagingTool.exe
+ 1. C:\Program Files (x86)\National Instruments\LabVIEW 2016\project\roboRIO Tool\roboRIO_ImagingTool.exe
  1. Assign team number if needed
  1. Check the `Format Target` box if the image listed below it is newer than what's currently installed
+1. Add the CTRE extensions to the RoboRIO web interface using the LifeBoat utility
+ 1. ACK! This completely removes the CAN display in the RoboRIO web interface, so don't do it!
+ 1. ~~Connect to RoboRIO with USB~~
+ 1. ~~Launch using the taskbar icon or from
+    C:\Users\Public\Public Documents\Cross The Road Electronics\LifeBoat\HEREO LifeBoat.exe~~
+ 1. ~~Switch to the "roboRIO Upgrade" tab~~
+ 1. ~~Press the "Update RIO Web-based Config" button~~
+ 1. ~~Quit out of LifeBoat and refresh RoboRIO web page to confirm it works~~
 1. Install Java 8
  1. Run \<home-directory\>/wpilib/tools/java-installer.jar (For example, C:\Users\jackson\wpilib\tools\)
  1. Use `Already Downloaded` button
@@ -47,6 +55,7 @@ After attending a competition, don't forget to reconfigure the radio for home us
 1. To configure a D-Link or OM5P_AN for home use
  1. Download and run the installer for the latest version of the FRC Radio Configuration Utility from
     https://usfirst.collab.net/sf/frs/do/listReleases/projects.wpilib/frs.frc_radio_configuration_utility
+ 1. **NOTE: version 17.2 of the tool fails to apply settings to D-Link radios, so use 16.4 from last year instead**
  1. Attach to the radio with an ethernet cable and optionally disable your computer's Wi-Fi
    * If using a USB/Thunderbolt Ethernet adapter, you may need to reboot Windows
  1. Run the Utility located in "C:\Program Files (x86)\FRC Radio Configuration Utility\"
