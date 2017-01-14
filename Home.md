@@ -4,25 +4,25 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
 * [[Programming Environment Set Up]]
 
-    Includes references to FIRST documents plus extra steps specific to our team.
+    Summarizes the FIRST "Getting Started" documents and then provides the extra steps specific to our team
 
 * [[Troubleshooting Build Problems]]
 
-    Solving problems with building projects.
+    Solving problems with building projects
 
 * [[Debug mode]]
 
-    Using debug mode in Eclipse to debug (especially robot problems, but really anything).
+    Using debug mode in Eclipse to debug (especially robot problems, but really anything)
 
 ## FRC Programming Help:
 
 * [Basics of FRC Commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
 
-    Help with programming commands.
+    Help with programming commands
 
 * [FRC API](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
 
-    All the javadoc for all of the FRC code.
+    All the Javadocs for the WPI libraries used in FRC code
 
 * [[Camera and Vision Processing]]
 
@@ -41,6 +41,7 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 * [[Upgrading Firmware and Setting Up Electronics]]
 
     A checklist of steps to upgrade the firmware on the FRC electronics, set up the Wi-Fi radio, and program the CAN motor controllers.
+
 * [ Help with Nav board -- gyro](http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/)
 
 ## Git 
