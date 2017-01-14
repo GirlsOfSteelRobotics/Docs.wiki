@@ -27,7 +27,7 @@ https://wpilib.screenstepslive.com/s/4485/m/13503/l/305566-current-software-revi
  1. Note: You must have a 2017 or later FRC image installed for this to work
  1. Connect to RoboRIO with USB
  1. Launch using the taskbar icon or from
-    C:\Users\Public\Public Documents\Cross The Road Electronics\LifeBoat\HEREO LifeBoat.exe
+    C:\Users\Public\Public Documents\Cross The Road Electronics\LifeBoat\HERO LifeBoat.exe
  1. Switch to the "roboRIO Upgrade" tab
  1. Press the "Update RIO Web-based Config" button
  1. Quit out of LifeBoat and restart RoboRIO to confirm it works
