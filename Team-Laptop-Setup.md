@@ -1,4 +1,4 @@
-We have a number of team laptops that we try to set up in a consistent fashion. Here's a checklist for installation of everything except the FRC-specific programming software. (Another page on this wiki covers the FRC details.)
+We have a number of team laptops that we try to set up in a consistent fashion. Here's a checklist for installation of everything except the FRC-specific programming software. (That's covered on the [[Programming Environment Set Up]] page.)
 
 * Get a USB drive with installers
   * Most of the installers mentioned below are available on a USB drive that Joe maintains
@@ -18,22 +18,8 @@ We have a number of team laptops that we try to set up in a consistent fashion. 
     * GitHub http://github.com/GirlsOfSteelRobotics/Docs/wiki
     * FRC Javadocs http://first.wpi.edu/FRC/roborio/release/docs/java/
     * FRC Screensteps https://wpilib.screenstepslive.com/s/4485
+    * RoboRIO http://roborio-3504-frc.local/
 
 * Install Silverlight, needed for the RoboRIO web interface https://microsoft.com/silverlight/
 
-* Install the GitHub desktop application for Mac or Windows
-  * https://desktop.github.com/
-  * On Windows, this includes the Git Shell, a very useful troubleshooting tool for Git experts
-  * Cancel out of the first-run setup for now
-
-* Install the Java SE Development Kit
-  * NOTE: The Java Runtime Environment isn't enough! We need the full JDK to write Java programs.
-  * http://www.oracle.com/technetwork/java/javase/downloads/index.html
-  * Use the update feature of the Java control panel to keep up with security fixes
-
-* Install the Eclipse integrated development environment (IDE)
-  * NOTE: You must select "Eclipse IDE for Java Developers" to get the properly customized package
-  * http://www.eclipse.org/downloads/packages/
-  * Run it the first time, setting the default workspace and disabling future prompts for it
-
-* Continue on to the Programmer Setup page for further directions
+* Continue to [[Programming Environment Set Up]] for further directions
