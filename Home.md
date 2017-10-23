@@ -10,13 +10,17 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     Summarizes the FIRST "Getting Started" documents and then provides the extra steps specific to our team
 
-* [[Software installers kept on USB Drive]]
+* [[Software Installers Kept on USB Drive]]
 
     Itemizes the software installers required for FRC programming that we cache on a USB drive. Includes version numbers and links to download/check for new releases.
 
 * [[Team Laptop Setup]]
 
     Installing Windows, Firefox, etc. on a team laptop
+
+* [[Changing the Team Number]]
+
+    Steps needed to change between the official team number and an alternate number used during summer camps
 
 ## FRC Programming Help:
 
