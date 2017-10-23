@@ -7,7 +7,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
   * <https://wpilib.screenstepslive.com/s/4485/m/13503/l/599670-installing-the-frc-2017-update-suite-all-languages>
 
 1. Obtain a USB drive with all the installers
-  * **The instructions below point to download sites for each step, but it will save a lot of time to use the USB drive that has everything downloaded for you.** See Joe to borrow one.
+  * **The instructions below point to download sites for each step, but it will save a lot of time to use the USB drive that has everything downloaded for you.** See Joe to borrow one. The contents are documented on the [[Software installers kept on USB Drive]] page.
 
 1. Create a personal GitHub account
   * <http://github.com/>
