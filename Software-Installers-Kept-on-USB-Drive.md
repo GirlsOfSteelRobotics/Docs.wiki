@@ -8,4 +8,5 @@
 | FRC NI Updates | Beta Update 5 | Y | N | [usfirst.collab.net](https://usfirst.collab.net/sf/frs/do/listReleases/projects.frc2018beta/frs.ni_updates) |
 | FRC Radio Config | 2018 Beta 1 | Y | N | [usfirst.collab.net](https://usfirst.collab.net/sf/frs/do/listReleases/projects.frc2018beta/frs.frc_radio_configuration) |
 | CTRE Framework | 5.0.8.2 | Y | Y | [usfirst.collab.net](https://usfirst.collab.net/sf/frs/do/listReleases/projects.frc2018beta/frs.ctre_phoenix_framework) |
+| CTRE Firmware | 2.128 | n/a | n/a | C:\Users\Public\Public Documents\FRC\ |
 | NavX MXP | 3.0.341 | Y | Y | [kauailabs.com](https://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/) |
