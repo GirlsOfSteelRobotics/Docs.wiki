@@ -3,7 +3,14 @@
 | Name | Version | Mac? | Windows? | URL |
 | :--- | :------ | :--- | ---- | :-- |
 | Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | [Eclipse Downloads](http://www.eclipse.org/downloads/) |
+| CTRE Framework | 4.4.1.14 (Old) | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
+| CTRE Firmware | 2.34 (Old) | Y | Y | [CTRE Talon SRX Tech Resources](http://www.ctr-electronics.com/control-system/motor-control/talon-srx.html#product_tabs_technical_resources) |
 
+## Extra Installers
+
+| Name | Version | Mac? | Windows? | URL |
+| :--- | :------ | :--- | ---- | :-- |
+| Firefox | 57.0.3 | Y | Y | [Firefox Download](https://www.mozilla.org/en-US/firefox/all/) |
 
 ## 2018 Beta
 
