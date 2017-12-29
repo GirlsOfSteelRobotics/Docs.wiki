@@ -1,3 +1,10 @@
+## Required Installers
+
+| Name | Version | Mac? | Windows? | URL |
+| :--- | :------ | :--- | ---- | :-- |
+| Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | [Eclipse Downloads](http://www.eclipse.org/downloads/) |
+
+
 ## 2018 Beta
 
 [File releases](https://usfirst.collab.net/sf/frs/do/viewSummary/projects.frc2018beta/frs)
