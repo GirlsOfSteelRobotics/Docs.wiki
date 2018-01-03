@@ -2,9 +2,14 @@
 
 | Name | Version | Mac? | Windows? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | [Eclipse Downloads](http://www.eclipse.org/downloads/) |
-| CTRE Framework | 4.4.1.14 (Old) | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
-| CTRE Firmware | 2.34 (Old) | Y | Y | [CTRE Talon SRX Tech Resources](http://www.ctr-electronics.com/control-system/motor-control/talon-srx.html#product_tabs_technical_resources) |
+| Java JDK | 1.8u151 | Y | Y | [Java JDK Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+| Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | http://www.eclipse.org/downloads/ |
+| CTRE Phoenix Framework | 5.0.9.2 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
+| CTRE Firmware | 2.128 | n/a | n/a | _Included in the Phoenix package above_ |
+| FRC Radio Config Util | 17.3 (Old) | Y | Y | [usfirst.collab.net](https://usfirst.collab.net/sf/frs/do/listReleases/projects.wpilib/frs.frc_radio_configuration_utility) |
+| GRIP | 1.5.2 | Y | Y | https://github.com/WPIRoboticsProjects/GRIP |
+| NI FRC Update Suite | 2017.2.0 (Old) | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2015/5112/en/) |
+| Silverlight | 5 | No | Y | https://www.microsoft.com/silverlight/ |
 
 ## Extra Installers
 
