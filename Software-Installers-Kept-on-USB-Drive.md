@@ -1,6 +1,6 @@
 ## Required Installers
 
-| Name | Version | Mac? | Windows? | URL |
+| Name | Version | Mac? | Win? | URL |
 | :--- | :------ | :--- | ---- | :-- |
 | Java JDK | 1.8u151 | Y | Y | [Java JDK Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 | Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | http://www.eclipse.org/downloads/ |
