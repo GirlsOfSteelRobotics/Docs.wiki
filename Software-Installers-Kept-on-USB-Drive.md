@@ -29,3 +29,9 @@
 | CTRE Framework | 5.0.8.2 | Y | Y | [usfirst.collab.net](https://usfirst.collab.net/sf/frs/do/listReleases/projects.frc2018beta/frs.ctre_phoenix_framework) |
 | CTRE Firmware | 2.128 | n/a | n/a | C:\Users\Public\Public Documents\FRC\ |
 | NavX MXP | 3.0.341 | Y | Y | [kauailabs.com](https://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/) |
+
+## Helpful Commands
+
+The rsync command is a fast way copy files, skipping any files that are already up to date at the destination. This command will update a USB drive mounted on /Volumes/FRC from an updated copy at ~/Desktop/FRC:
+
+`rsync --itemize-changes --recursive --times --specials --exclude=.DS_Store --delete-excluded ~/Desktop/FRC/ /Volumes/FRC`
