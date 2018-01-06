@@ -6,7 +6,7 @@
 | Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | http://www.eclipse.org/downloads/ |
 | CTRE Phoenix Framework | 5.1.2.1 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
 | CTRE Firmware | 2.129 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
-| FRC Radio Config Util | 17.3 (Old) | Y | Y | [Radio config download](https://firstfrc.blob.core.windows.net/frc2018/Radio/) |
+| FRC Radio Config Util | 18.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio#download_the_software) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 | NI FRC Update Suite | 2018.0.0 (Encrypted) | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2015/5112/en/) |
 | Silverlight | 5 | No | Y | https://www.microsoft.com/silverlight/ |
