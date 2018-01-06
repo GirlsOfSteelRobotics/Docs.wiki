@@ -7,7 +7,7 @@
 | CTRE Phoenix Framework | 5.1.2.1 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
 | CTRE Firmware | 2.129 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | FRC Radio Config Util | 17.3 (Old) | Y | Y | [usfirst.collab.net](https://usfirst.collab.net/sf/frs/do/listReleases/projects.wpilib/frs.frc_radio_configuration_utility) |
-| GRIP | 1.5.2 | Y | Y | https://github.com/WPIRoboticsProjects/GRIP |
+| GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 | NI FRC Update Suite | 2018.0.0 (Encrypted) | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2015/5112/en/) |
 | Silverlight | 5 | No | Y | https://www.microsoft.com/silverlight/ |
 
