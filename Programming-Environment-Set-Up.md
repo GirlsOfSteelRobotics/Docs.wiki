@@ -35,6 +35,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * In Install/Update > Automatic Updates, turn on updates each time Eclipse is started
         * In Java > Editor > Folding, turn off the initially fold checkbox for Comments and Imports
         * In WPILib Preferences, set the team number
+        * In WPILib Preferences, turn off "Auto Manage User Libraries"
     * Install the FRC plug-ins
         * Under the "Help" menu, choose "Install New Software..."
         * Click the "Add" button to the right of the "Work with" field
