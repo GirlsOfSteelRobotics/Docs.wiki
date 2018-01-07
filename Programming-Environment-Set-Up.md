@@ -14,15 +14,15 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
     * <http://github.com/>
     * If you already have one for school, there's no need to create another
 
-1. [OPTIONAL] Install the Mac or Windows GitHub client application:
-    * <https://desktop.github.com/>
-    * On Windows, this includes the Git Shell, a very useful troubleshooting tool for Git experts
-    * If setting up a team laptop, cancel out of the first-run setup for now
+1. [OPTIONAL] Install the command line tool for Git:
+    * Note: I'm no longer recommending the [GitHub Desktop Client](https://desktop.github.com/) since the latest version doesn't include Git Shell or other command line tools
+    * On the Mac, open a Terminal window and run `xcode-select --install` and install the developer command line tools
+    * On Windows, ... _need to fill in details on a good Git package for Windows_
 
 1. Install the latest Java SE Development Kit
     * NOTE: The Java Runtime Environment isn't enough! We need the full JDK to write Java programs.
-    * <http://www.oracle.com/technetwork/java/javase/downloads/index.html>
-    * Use the update feature of the Java control panel to keep up with security fixes
+    * Run the installer on the USB drive or download from <http://www.oracle.com/technetwork/java/javase/downloads/index.html>
+    * Periodically use the update feature of the Java control panel to keep up with security fixes
 
 1. Install the Eclipse integrated development environment (IDE)
     * If using the USB drive, copy the Eclipse folder to "C:\Program Files\" or the Eclipse application to "Applications"
@@ -31,7 +31,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
     * Run it the first time
     * When prompted to choose the workspace, leave the suggested location and select the checkbox to set it as default
     * Set some important preferences in "Windows > Preferences" or "Eclipse > Preferences"
-        * In General > Workspace, turn on "Save automatically before build" (this might be the default as of Neon.2)
+        * In General > Workspace, turn on "Save automatically before build"
         * In Install/Update > Automatic Updates, turn on updates each time Eclipse is started
         * In Java > Editor > Folding, turn off the initially fold checkbox for Comments and Imports
         * In WPILib Preferences, set the team number
@@ -41,27 +41,29 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * Click the "Add" button to the right of the "Work with" field
             * Enter the name "FRC Plug-ins"
             * Enter the location `http://first.wpi.edu/FRC/roborio/release/eclipse/` and press OK
-        * The main area should update with the available plug-ins. Select all of them or just the Java plug-in.
+        * The main area should update with the available plug-ins. Expand the list and select the plug-in for Java.
         * Move through the rest of the installation wizard by pressing Next/Finish
         * You will get a warning about installing software that contains unsigned content. This is expected, so press OK.
 
 1. Install support files from Cross The Road Electronics (for Talon SRX)
-    * Locate on the USB drive or download the "CTRE Toolsuite Installer" for Windows or "CTRE Toolsuite Package (non-installer)" for Mac
-        http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources
-    * For the Mac, the USB drive has a really helpful "CTRE-Installer.command" file you can double-click to install the files
-    * On Windows, start the installer, de-select the Hero C# option, leaving Lifeboat and the roboRIO-FRC options enabled
+    * On the Mac:
+        * If you have the USB drive, launch the `CTRE-Installer.command` file, an installer written by Girls of Steel
+        * Otherwise, download the `CTRE Phoenix Framework (no installer) package.zip` from <http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources>
+        * Open (expand) the zip file and follow the instructions in the README file
+    * On Windows: 
+        * Locate on the USB drive or download the `CTRE Phoenix Framework Installer` from <http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources>
+        * Run the installer, de-selecting the Hero C# option, leaving Lifeboat and the roboRIO-FRC options enabled
 
 1. [OPTIONAL] Install the Driver Station and other tools
-    * If you have a Windows computer, you can install the FRC Update to get:
+    * If you have a Windows computer, the FRC Update will provide:
         * FRC Driver Station
         * Smart Dashboard
-        * RoboRIO Java Installer
-    * If a previous year's FRC Update was installed, go to Control Panel/Programs and Features to remove it
-    * Copy the installer from the USB drive or download it from <http://www.ni.com/download/first-robotics-software-2017/6492/en/>
+    * If a previous year's FRC Update was installed, go to Settings > Apps and uninstall it
+    * Run the installer from the USB drive or download it from <http://www.ni.com/download/first-robotics-software-2017/6492/en/>
     * A team-specific serial number is required
         * Ask a leader or mentor for the number
-    * Please don't put our serial number in a public document such as this wiki
-     * Provide your NI account name and password, creating one if needed
+        * Please don't put our serial number in a public document such as this wiki
+    * Provide your NI account name and password, creating one if needed
 
 1. First-time import (clone) of projects from GitHub
     1. Start Eclipse if it's not already running
@@ -69,10 +71,10 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
     1. Open up the `Git` folder using the disclosure triangle
     1. Select `Projects from Git` and click `Next >` 
     1. Select `Clone URI` and click `Next >`
-    1. In the `URI` field, enter `https://github.com/GirlsOfSteelRobotics/2017GirlsOfSteel.git`
+    1. In the `URI` field, enter `https://github.com/GirlsOfSteelRobotics/2018GirlsOfSteel.git`
     1. Many of the other fields are filled in based on the URI
     1. If empty, fill in the `User` and `Password` fields with your GitHub login info
-    1. Enable the `Store in Secure Store` checkbox
+    1. Enable the `Store in Secure Store` checkbox (if on your personal laptop as opposed to a team laptop)
     1. Click `Next >`
     1. Make sure the `Master` branch is checked and click `Next >`
     1. If you see an error "<directory> is not an empty directory", `Cancel` and use the import process listed next
@@ -81,18 +83,18 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
     1. A list of projects appears. Select any you would like to have available in Eclipse.
     1. Click `Finish`
 
-    The above process created a "git" folder in your home directory, with a "2017GirlsOfSteel" folder under it. Each of the projects in the repository are stored as a folder under the "2017GirlsOfSteel" folder.
+    The above process created a "git" folder in your home directory, with a "2018GirlsOfSteel" folder under it. Each of the projects in the repository are stored as a folder under the "2018GirlsOfSteel" folder.
 
 1. Importing more team projects from GitHub
 
-    Importing projects from the same repository that was cloned to your computer in the steps above is a little bit simpler because the files already exist on your hard drive. They've already been downloaded from GitHub with the rest of the repository and have been kept up to date with any Pull operations. Importing additional projects is just a matter of telling Eclipse to add them to your list.
+    Importing projects from the same repository that was cloned to your computer in the steps above is a little bit simpler because the files already exist on your hard drive. They've already been downloaded from GitHub with the rest of the repository and have been kept up to date with any Pull operation. Importing additional projects is just a matter of telling Eclipse to add them to your list.
 
     1. Start Eclipse if it's not already running
     1. From the `File` menu, choose `Import...`
     1. Open up the `Git` folder using the disclosure triangle
     1. Select `Projects from Git` and click `Next >` 
     1. Select `Existing local repository` and click `Next >`
-    1. Choose `2017GirlsOfSteel` from the list and click `Next > `
+    1. Choose `2018GirlsOfSteel` from the list and click `Next > `
     1. Make sure `Import existing Eclipse project` is selected and click `Next >`
     1. A list of projects appears. Select any you would like to have available in Eclipse.
     1. Click `Finish`
@@ -108,7 +110,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
 
 1. Fix build path errors
 
-    The projects imported in the step above might all show build path errors. If you see this issue, it can be fixed by creating a temporary project based on the WPIlib templates. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.
+    The projects imported in the step above might all show build path errors. If you see this issue, it can be fixed by creating a temporary project based on a WPIlib template. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.
 
     1. Create a temporary FRC Java project
         1. From the File menu, choose New...
