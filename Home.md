@@ -28,10 +28,6 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     All the Javadocs for the WPI libraries used in FRC code
 
-* [[Troubleshooting Build Problems]]
-
-    Solving problems with building projects
-
 * [[Debug mode]]
 
     Using debug mode in Eclipse to debug (especially robot problems, but really anything)
