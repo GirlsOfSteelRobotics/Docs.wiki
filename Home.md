@@ -28,10 +28,6 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     All the Javadocs for the WPI libraries used in FRC code
 
-* [Basics of FRC Commands](https://dl.dropboxusercontent.com/u/168798070/BasicsofFRCCommands.pdf)
-
-    Help with programming commands
-
 * [[Troubleshooting Build Problems]]
 
     Solving problems with building projects
@@ -50,7 +46,7 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     What do all those blinky lights really mean? Find out here.
 
-* [ Help with Nav board -- gyro](http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/)
+* [ Help with NavX board -- gyro](http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/)
 
 ## Git 
 
@@ -73,5 +69,3 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 * [[Problems, symptoms, and solutions]]
 
     A page for problems you might run into, how to diagnose them, and how to solve them.  NOTE: ADD NEW ERROR MESSAGES WHEN YOU HAVE THEM.
-
-(more to come on merging, the history, undoing commits, etc, etc, in a bit.)
