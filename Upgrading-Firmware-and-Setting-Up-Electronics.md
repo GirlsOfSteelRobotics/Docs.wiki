@@ -1,11 +1,5 @@
 This is a quick reference guide to upgrading and setting up the FRC electronics.
 
-### Version Numbers
-
-In 2016, FIRST published an official list of version numbers for all FRC software and firmware components. It had the minimum versions required for competition, the latest version available, and links to the full installation directions. Unfortunately, the page isn't available in the 2017 documentation set. I'm leaving the link here in case they recreate it closer to competition season.
-
-https://wpilib.screenstepslive.com/s/4485/m/13503/l/305566-current-software-revisions
-
 ### RoboRio
 1. Upgrade firmware
     1. Connect to the roboRIO with USB
