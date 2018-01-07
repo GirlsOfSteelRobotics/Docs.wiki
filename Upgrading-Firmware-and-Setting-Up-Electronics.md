@@ -59,9 +59,10 @@ After attending a competition, don't forget to reconfigure the radio for home us
     1. If not already done, update to this year's firmware (otherwise, configuration will fail)
         1. Power off the radio by pulling out the power cord
         1. Press the "Load Firmware" button
-        1. When prompted, put the power cord back in
-    1. Fill in the robot name to avoid having multiple robots with the same Wi-Fi name
-        1. The resulting name is composed of the two fields: "team number"_"robot name"
+        1. When prompted, re-insert the power cord
+    1. Fill in a robot name specific to this robot (e.g. PracticeBot)
+        1. This avoids having multiple robots with the same Wi-Fi name
+        1. The resulting name is composed of the team number and name (e.g. 3504_PracticeBot)
     1. Press the `Configure` button and exit the utility when finished
  
 1. Configure a D-Link radio for home use
