@@ -2,7 +2,7 @@
 
 You might get a warning for each project saying that "the project cannot be built until build path errors are corrected." The specific error, shown further down in the list of errors, is that the "networktables" and "wpilib" classpath variables aren't set. 
 
-To correct this problem, create and then delete a temporary project based on the WPIlib templates. That operation will automatically add definitions for the missing classpath variables. See the main setup guide in this Wiki for step-by-step directions.
+To correct this problem, create and then delete a temporary project based on the WPIlib templates. That operation will automatically add definitions for the missing classpath variables. See [[Programming Environment Set Up]] in this Wiki for step-by-step directions.
 
 Here are the manual steps for fixing the same problem. The above referenced solution is much simpler but I still want to keep them around, just in case.
 
