@@ -1,9 +1,9 @@
-This is a quick reference guide to upgrading and setting up the FRC electronics.
+This is a quick reference guide to upgrading and setting up the FRC electronics. Many of the utilities mentioned are Windows-only.
 
 ### RoboRio
 1. Upgrade firmware
     1. Connect to the roboRIO with USB
-    1. In Firefox/IE visit http://172.22.11.2/
+    1. In Internet Explorer (not Firefox, Chrome, or Edge) visit http://172.22.11.2/
     1. Login with "admin" and blank password
     1. Click `Update Firmware` button
     1. Firmware is in "C:\Program Files (x86)\National Instruments\Shared\Firmware\cRIO\76F2\"
