@@ -16,8 +16,8 @@ This is a quick reference guide to upgrading and setting up the FRC electronics.
     1. Connect to the roboRIO with USB
     1. Launch the LifeBoat utility using the taskbar icon or from
     C:\Users\Public\Public Documents\Cross The Road Electronics\LifeBoat\HERO LifeBoat.exe
-    1. Switch to the `roboRIO Upgrade` tab
-    1. Press the `Update RIO Web-based Config` button
+    1. Switch to the `FRC roboRIO` tab
+    1. Press the `Install Phoenix/Web-based Config` button
     1. Quit out of LifeBoat and restart the roboRIO
 
 ### PCM, PDP, and CAN Talons
