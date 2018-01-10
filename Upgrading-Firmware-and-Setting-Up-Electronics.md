@@ -28,7 +28,7 @@ This is a quick reference guide to upgrading and setting up the FRC electronics.
     1. Login with "admin" and blank password
     1. Select device to be checked or upgraded on left side
     1. If upgrade is needed, firmware files are in
-    "C:\Users\Public\Documents\FRC"
+    "C:\Users\Public\Public Documents\FRC"
 1. Set CAN ID numbers
     1. Each CAN ID is preset to 0 at the factory
     1. If there are multiple devices of the same type (PCM, PDP, or Talon), each needs a unique ID
