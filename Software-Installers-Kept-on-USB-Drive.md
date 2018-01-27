@@ -15,7 +15,7 @@
 
 | Name | Version | Mac? | Windows? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| Firefox | 57.0.4 | Y | Y | [Firefox Download](https://www.mozilla.org/en-US/firefox/all/) |
+| Firefox | 58.0 | Y | Y | [Firefox Download](https://www.mozilla.org/en-US/firefox/all/) |
 
 ## Helpful Commands
 
