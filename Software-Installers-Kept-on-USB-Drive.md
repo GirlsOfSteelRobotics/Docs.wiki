@@ -2,7 +2,7 @@
 
 | Name | Version | Mac? | Win? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| Java JDK | 1.8u151 | Y | Y | [Java JDK Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+| Java JDK | 1.8u161 | Y | Y | [Java JDK Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 | Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | http://www.eclipse.org/downloads/ |
 | CTRE Phoenix Framework | 5.2.1.1 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
 | CTRE Firmware | 3.3 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
