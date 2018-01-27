@@ -8,7 +8,7 @@
 | CTRE Firmware | 3.3 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | FRC Radio Config Util | 18.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio#download_the_software) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
-| NI FRC Update Suite | 2018.0.0 | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2015/5112/en/) |
+| NI FRC Update Suite | 2018.1.0 | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2015/5112/en/) |
 | Silverlight | 5 | No | Y | https://www.microsoft.com/silverlight/ |
 
 ## Extra Installers
