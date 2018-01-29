@@ -36,6 +36,10 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     Notes on using computer vision to locate the reflective game markers
 
+* [[LIDAR-Lite Distance Sensor]]
+
+    Using the LIDAR-Lite distance sensor with the FRC roboRIO
+
 ## Electronics Hardware:
 
 * [Status Light Quick Reference](https://wpilib.screenstepslive.com/s/4485/m/24166/l/144972-status-light-quick-reference)
