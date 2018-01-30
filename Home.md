@@ -46,6 +46,10 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     What do all those blinky lights really mean? Find out here.
 
+* [[Robot Directionality and Motor Wiring]]
+
+    Conventions for wiring motors, assigning Talon IDs, deciding when to invert motors, and more
+
 * [ Help with NavX board -- gyro](http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/)
 
 ## Git 
