@@ -19,6 +19,7 @@ Correcting the polarity at the motor/controller connection is preferred because:
 * it is legal under FRC rules
 * CIM motors have red/black captive wires instead of terminals, so reversing at the back of the motor is not possible
 * the change is applied consistently across all drive motors, not just the left half or right half
+* the Power Pole connectors we normally use make the job easy
 * everything else "just works" under this convention
 
 ## Motor Direction Factors
@@ -30,3 +31,9 @@ This section has more details on all factors that influence the driving and turn
 Many small motors have terminals on the back where power wires are attached. Many, but not all, such motors have markers to indicate which is expected to be positive (red) versus negative (black) input. It's quite possible to attach them in the opposite way, either on purpose or by accident. Larger motors, such as the CIMs we use for the drive train, often have their inputs hardwired inside the motor casing with red and black wires coming out of the enclosure. These are obviously much more difficult to reverse.
 
 We recommend leaving hardwired inputs alone, per FRC rules, and attaching wires to terminals following the indicated polarity. In case you have a motor with no polarity markings, motor manufacturers generally have positive inputs result in [RESEARCH AND FILL IN: clockwise/counter-clockwise] rotation when viewed from the end of the output shaft.
+
+### Motor to Motor Controller Connection
+
+Our favorite motor controller, the Talon SRX from Cross The Road Electronics, has green and white output wires to be attached to the motor. Other controllers have screw terminals where the motor wires can be secured. According to my understanding of the FRC rules, it is legal to attach the motor in either orientation (red wire to positive output or to negative output.) 
+
+We use [Power Pole](http://www.andersonpower.com/us/en/products/powerpole/index.aspx) connectors from AndyMark on the motors and controllers. One feature of this system is that the connectors can be easily pulled apart and reassembled with the wire positions reversed.
