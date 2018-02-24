@@ -4,7 +4,7 @@
 | :--- | :------ | :--- | ---- | :-- |
 | Java JDK | 1.8u161 | Y | Y | [Java JDK Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 | Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | http://www.eclipse.org/downloads/ |
-| CTRE Phoenix Framework | 5.2.1.1 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
+| CTRE Phoenix Framework | 5.2.2.0 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
 | CTRE Firmware | 3.3 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | FRC Radio Config Util | 18.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio#download_the_software) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
@@ -15,7 +15,7 @@
 
 | Name | Version | Mac? | Windows? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| Firefox | 58.0 | Y | Y | [Firefox Download](https://www.mozilla.org/en-US/firefox/all/) |
+| Firefox | 58.0.2 | Y | Y | [Firefox Download](https://www.mozilla.org/en-US/firefox/all/) |
 
 ## Helpful Commands
 
