@@ -40,6 +40,10 @@ _This Wiki contains procedural documentation for the Girls of Steel FRC programm
 
     Using the LIDAR-Lite distance sensor with the FRC roboRIO
 
+* [[Tuning PID and Related Parameters]]
+
+    How to estimate and tune closed-loop control parameters for Talon SRX motor controllers
+
 ## Electronics Hardware:
 
 * [Status Light Quick Reference](https://wpilib.screenstepslive.com/s/4485/m/24166/l/144972-status-light-quick-reference)
