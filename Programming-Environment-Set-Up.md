@@ -17,7 +17,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
 1. [OPTIONAL] Install the command line tool for Git:
     * Note: I'm no longer recommending the [GitHub Desktop Client](https://desktop.github.com/) since the latest version doesn't include Git Shell or other command line tools
     * On the Mac, open a Terminal window and run `xcode-select --install` and install the developer command line tools
-    * On Windows, ... _need to fill in details on a good Git package for Windows_
+    * On Windows, ... _need to fill in details on a good Git package for Windows. Maybe https://git-scm.com/download/win?_
 
 1. Install the latest Java SE Development Kit
     * NOTE: The Java Runtime Environment isn't enough! We need the full JDK to write Java programs.
