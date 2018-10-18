@@ -30,12 +30,6 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * NOTE: You must select "Eclipse IDE for Java Developers" to get the properly customized package
     * Run it the first time
     * When prompted to choose the workspace, leave the suggested location and select the checkbox to set it as default
-    * Set some important preferences in "Windows > Preferences" or "Eclipse > Preferences"
-        * In General > Workspace, turn on "Save automatically before build"
-        * In Install/Update > Automatic Updates, turn on updates each time Eclipse is started
-        * In Java > Editor > Folding, turn off the initially fold checkbox for Comments and Imports
-        * In WPILib Preferences, set the team number
-        * In WPILib Preferences, turn off "Auto Manage User Libraries"
     * Install the FRC plug-ins
         * Under the "Help" menu, choose "Install New Software..."
         * Click the "Add" button to the right of the "Work with" field
@@ -44,6 +38,12 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * The main area should update with the available plug-ins. Expand the list and select the plug-in for Java.
         * Move through the rest of the installation wizard by pressing Next/Finish
         * You will get a warning about installing software that contains unsigned content. This is expected, so press OK.
+    * Set some important preferences in "Windows > Preferences" or "Eclipse > Preferences"
+        * In General > Workspace, turn on "Save automatically before build"
+        * In Install/Update > Automatic Updates, turn on updates each time Eclipse is started
+        * In Java > Editor > Folding, turn off the initially fold checkbox for Comments and Imports
+        * In WPILib Preferences, set the team number
+        * In WPILib Preferences, turn off "Auto Manage User Libraries"
 
 1. Install support files from Cross The Road Electronics (for Talon SRX)
     * On the Mac:
