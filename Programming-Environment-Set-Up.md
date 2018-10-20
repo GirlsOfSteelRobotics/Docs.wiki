@@ -39,7 +39,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * Move through the rest of the installation wizard by pressing Next/Finish
         * You will get a warning about installing software that contains unsigned content. This is expected, so press OK.
     * Set some important preferences in "Windows > Preferences" or "Eclipse > Preferences"
-        * In General > Workspace, turn on "Save automatically before build"
+        * In General > Workspace > Build, turn on "Save automatically before build"
         * In Install/Update > Automatic Updates, turn on updates each time Eclipse is started
         * In Java > Editor > Folding, turn off the initially fold checkbox for Comments and Imports
         * In WPILib Preferences, set the team number
