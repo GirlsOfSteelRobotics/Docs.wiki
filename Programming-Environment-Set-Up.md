@@ -54,7 +54,7 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * Locate on the USB drive or download the `CTRE Phoenix Framework Installer` from <http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources>
         * Run the installer, de-selecting the Hero C# option, leaving Lifeboat and the roboRIO-FRC options enabled
 
-1. [OPTIONAL] Install the Driver Station and other tools
+1. [WINDOWS ONLY] Install the Driver Station and other tools
     * If you have a Windows computer, the FRC Update will provide:
         * FRC Driver Station
         * Smart Dashboard
@@ -64,6 +64,9 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
         * Ask a leader or mentor for the number
         * Please don't put our serial number in a public document such as this wiki
     * Provide your NI account name and password, creating one if needed
+
+1. [WINDOWS ONLY] Install the FRC Radio Configuration Utility
+    * Run the installer from the USB drive or download the latest version from <https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio#download_the_software>
 
 1. First-time import (clone) of projects from GitHub
     1. Start Eclipse if it's not already running
