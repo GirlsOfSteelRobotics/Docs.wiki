@@ -2,20 +2,16 @@
 
 | Name | Version | Mac? | Win? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| Java JDK | 1.8u161 | Y | Y | [Java JDK Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-| Eclipse IDE for Java Devs | Oxygen.2 (4.7.2) | Y | Y | http://www.eclipse.org/downloads/ |
-| CTRE Phoenix Framework | 5.3.1.0 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources) |
-| CTRE Firmware | 3.8 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
-| FRC Radio Config Util | 18.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio#download_the_software) |
+| CTRE Phoenix Framework | 5.12.0.1 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) |
+| CTRE Talon SRX Firmware | 4.11 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
+| FRC Radio Config Util | 19.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio) |
+| NI FRC Update Suite | 2019.0.0 | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
-| NI FRC Update Suite | 2018.1.0 | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2015/5112/en/) |
-| Silverlight | 5 | No | Y | https://www.microsoft.com/silverlight/ |
 
 ## Extra Installers
 
 | Name | Version | Mac? | Windows? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| Firefox | 58.0.2 | Y | Y | [Firefox Download](https://www.mozilla.org/en-US/firefox/all/) |
 
 ## Helpful Commands
 
