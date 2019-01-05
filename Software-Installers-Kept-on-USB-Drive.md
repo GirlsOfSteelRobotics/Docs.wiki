@@ -6,6 +6,7 @@
 | CTRE Talon SRX Firmware | 4.11 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | FRC Radio Config Util | 19.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio) |
 | NI FRC Update Suite | 2019.0.0 | No | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
+| WPILib | 2019.1.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 
 ## Extra Installers
