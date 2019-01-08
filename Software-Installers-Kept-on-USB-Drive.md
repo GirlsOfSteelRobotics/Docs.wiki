@@ -7,8 +7,6 @@
 | FRC Radio Config Util | 19.1.0 | Y | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio) |
 | GIT-SCM | 2.20.1 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
-| Mindsensors FRC Library | unknown | Y | Y | [See FRC Library link](http://www.mindsensors.com/blog/how-to/how-to-use-sd540c-and-canlight-with-roborio) |
-| Mindsensors Configuration Tool | unknown | Y | Y | [Config Tool Blog](http://www.mindsensors.com/blog/how-to/using-the-mindsensors-configuration-tool) |
 | NI FRC Update Suite | 2019.0.0 | no | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
 | WPILib | 2019.1.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 
@@ -16,6 +14,8 @@
 
 | Name | Version | Mac? | Windows? | URL |
 | :--- | :------ | :--- | ---- | :-- |
+| Mindsensors FRC Library | ***Not compatible with 2019 FRC*** | Y | Y | [See FRC Library link](http://www.mindsensors.com/blog/how-to/how-to-use-sd540c-and-canlight-with-roborio) |
+| Mindsensors Configuration Tool | ***Not compatible with 2019 FRC*** | Y | Y | [Config Tool Blog](http://www.mindsensors.com/blog/how-to/using-the-mindsensors-configuration-tool) |
 
 ## Helpful Commands
 
