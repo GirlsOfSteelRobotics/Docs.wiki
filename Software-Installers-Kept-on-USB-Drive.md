@@ -8,7 +8,7 @@
 | GIT-SCM | 2.20.1 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 | NI FRC Update Suite | 2019.1.0 | no | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
-| WPILib | 2019.1.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
+| WPILib | 2019.2.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 
 ## Extra Installers
 
