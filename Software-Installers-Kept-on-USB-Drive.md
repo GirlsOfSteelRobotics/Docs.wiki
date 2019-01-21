@@ -4,11 +4,13 @@
 | :--- | :------ | :--- | ---- | :-- |
 | CTRE Phoenix Framework | 5.12.1.0 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) |
 | CTRE Talon SRX Firmware | 4.11 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
+| CTRE-Installer | 1.0 | Y | no | [CTRE Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/CTRE-Installer.command) |
 | FRC Radio Config Util | 19.1.0 | no | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio) |
 | GIT-SCM | 2.20.1 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 | NI FRC Update Suite | 2019.1.0 | no | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
 | WPILib | 2019.2.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
+| WPILib-Installer | 1.0 | Y | no | [WPILib Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/WPILib-Installer.command) |
 
 ## Extra Installers
 
