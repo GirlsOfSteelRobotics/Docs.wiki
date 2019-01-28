@@ -24,4 +24,4 @@
 
 The rsync command is a fast way copy files, skipping any files that are already up to date at the destination. This command will update a USB drive mounted on /Volumes/FRC from an updated folder at ~/Desktop/FRC:
 
-`rsync --itemize-changes --recursive --delete --times --omit-dir-times --modify-window=1 --specials --links --exclude=.DS_Store --exclude=._.DS_Store --exclude=/.Spotlight-V100 --filter='protect /.fseventsd' --filter='protect /System Volume Information' ~/Desktop/FRC/ /Volumes/FRC`
+`rsync --itemize-changes --recursive --delete --times --omit-dir-times --modify-window=1 --specials --links --exclude=.DS_Store --exclude=._.DS_Store --exclude=/.Spotlight-V100 --exclude=.fseventsd --exclude='/System Volume Information' ~/Desktop/FRC/ /Volumes/FRC`
