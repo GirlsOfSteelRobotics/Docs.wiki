@@ -2,7 +2,7 @@
 
 | Name | Version | Mac? | Win? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| CTRE Phoenix Framework | 5.14.0.0 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) |
+| CTRE Phoenix Framework | 5.14.1.2 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) |
 | CTRE Talon SRX Firmware | 4.17 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | CTRE-Installer | 1.0 | Y | no | [CTRE Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/CTRE-Installer.command) |
 | FRC Radio Config Util | 19.1.1 | no | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio) |
