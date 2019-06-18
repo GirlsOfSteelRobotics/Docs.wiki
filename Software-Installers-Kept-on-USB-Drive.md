@@ -13,12 +13,6 @@
 | WPILib | 2019.4.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 | WPILib-Installer | 1.0 | Y | no | [WPILib Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/WPILib-Installer.command) |
 
-## Extra Installers
-
-| Name | Version | Mac? | Windows? | URL |
-| :--- | :------ | :--- | ---- | :-- |
-| Mindsensors FRC Library | ***Not compatible with 2019 FRC*** | Y | Y | [See FRC Library link](http://www.mindsensors.com/blog/how-to/how-to-use-sd540c-and-canlight-with-roborio) |
-| Mindsensors Configuration Tool | ***Not compatible with 2019 FRC*** | Y | Y | [Config Tool Blog](http://www.mindsensors.com/blog/how-to/using-the-mindsensors-configuration-tool) |
 
 ## Helpful Commands
 
