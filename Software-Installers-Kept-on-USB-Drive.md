@@ -10,7 +10,7 @@
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 | NI FRC Update Suite | 2019.2.0 | no | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
 | Spark Max Client App | 1.0.0 (with fw 1.1.33) | no | Y | [Spark Max Software](http://www.revrobotics.com/sparkmax-software/) |
-| Spark Max Java Library | 1.1.9 | Y | Y | _WPILib: Install new library (Online)_ from https://www.revrobotics.com/content/sw/max/sdk/REVRobotics.json |
+| Spark Max Java Library | 1.1.9 | Y | Y | _WPILib: Install new library (Online)_ from `https://www.revrobotics.com/content/sw/max/sdk/REVRobotics.json` |
 | Visual Studio Code | 1.35.1 | Y | no | Mac only! [VS Code Downloads](https://code.visualstudio.com/download) |
 | WPILib | 2019.4.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 | WPILib-Installer | 1.0 | Y | no | [WPILib Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/WPILib-Installer.command) |
