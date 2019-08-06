@@ -24,7 +24,7 @@ We typically want the robot to go from stopped to full speed in something like 0
 * To test the calculated value of P, use it to drive to some position. While it's still running, back-drive the motor to see if it promptly responds to additional error. If you're able to move the motor further than you'd like, double P until it is responsive enough.
     * P = P * 2^n, where n=0, 1, 2, etc.  = ________
 * Set the derivative gain (D) to correct for any overshoot at the end of travel. If overshooting is observed, start with 10 times the proportional gain.
-    * D = P * 10% = ________
+    * D = P * 10 = ________
 * If the mechanism being controlled needs to have very precise positioning, you may need to use the integral gain and integral zone to clean up any residual error. If the above calculations are good enough, skip these values. Because integral values accumulate error over time, they can add up quickly and introduce massive throttle changes at surprising times. Start by observing the typical residual error in positioning. Start with an integral zone (range of error values over which those errors are accumulated into the I term) of two times the typical error.
     * typResidual = ________  sensor positions
     * iZone = 2 * typResidual = ________
