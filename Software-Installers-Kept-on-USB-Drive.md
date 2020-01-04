@@ -2,17 +2,17 @@
 
 | Name | Version | Mac? | Win? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| CTRE Phoenix Framework | 5.14.1.2 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) |
-| CTRE Talon SRX Firmware | 4.22 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
+| CTRE Phoenix Framework | 5.17.3.1 | Y | Y | [CTRE Hero Tech Resources](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources) |
+| CTRE Talon SRX Firmware | 20.0 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | CTRE-Installer | 1.0 | Y | no | [CTRE Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/CTRE-Installer.command) |
-| FRC Radio Config Util | 19.1.1 | no | Y | [Radio config docs](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144986-programming-your-radio) |
-| GIT-SCM | 2.22.0 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
+| FRC Radio Config Util | 20.0.0 | no | Y | [Radio config docs] (https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/radio-programming.html) |
+| GIT-SCM | 2.24.1.2 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
-| NI FRC Update Suite | 2019.2.0 | no | Y | [NI Download Site](http://www.ni.com/download/first-robotics-software-2017/7904/en/) |
-| Spark Max Client App | 1.0.0 (with fw 1.1.33) | no | Y | [Spark Max Software](http://www.revrobotics.com/sparkmax-software/) |
-| Spark Max Java Library | 1.1.9 | Y | Y | _WPILib: Install new library (Online)_ from `https://www.revrobotics.com/content/sw/max/sdk/REVRobotics.json` |
-| Visual Studio Code | 1.35.1 | Y | no | Mac only! [VS Code Downloads](https://code.visualstudio.com/download) |
-| WPILib | 2019.4.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
+| NI FRC Update Suite | 2020 | no | Y | [NI Download Site](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html#333285) |
+| Spark Max Client App | 2.0.0 (with fw 1.5.1) | no | Y | [Spark Max Software](https://www.revrobotics.com/sparkmax-software/#client-installation-instructions) |
+| Spark Max Java Library | 1.5.1 | Y | Y | _WPILib: Install new library (Online)_ from `https://www.revrobotics.com/content/sw/max/sdk/REVRobotics.json` |
+| Visual Studio Code | 1.41.1 | Y | no | Mac only! [VS Code Downloads](https://code.visualstudio.com/download) |
+| WPILib | 2020.1.2 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 | WPILib-Installer | 1.0 | Y | no | [WPILib Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/WPILib-Installer.command) |
 
 
