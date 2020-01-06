@@ -42,7 +42,7 @@ The official FIRST documentation for installing the FRC programming tools is a b
             * There's no need to make a copy of the folder unless others are waiting for a flash drive
         1. Run (double-click) the WPI library installer: `WPILibInstaller_Windows64-*.exe`
             * It is recommended to install for `All Users` when prompted
-            * In the main installer window, click on `Select Existing Download`
+            * In the main installer window, click on `Select/Download VS Code`, then `Select Existing Download`
             * Select the `OfflineVsCodeFiles-*.zip` from the `Windows` folder of the USB drive
             * Make sure the checkbox for `Visual Studio Code` is checked
             * Click `Execute Install` and wait for the installer to finish
