@@ -57,15 +57,16 @@ The official FIRST documentation for installing the FRC programming tools is a b
         1. Run the FRC Radio Configuration installer: `FRC_Radio_Configuration-*.exe` 
             * Accept any default installation options
             * You will be prompted to install a network packet utility as subtask of this installer
+            * Be sure to choose `I want to reboot later`, as instructed by the installer
         1. Run the Git installer: `Git-*.exe`
-            * There are many, many options presented to customize your Git environment
+            * There are many, many pages of options presented to customize your Git environment
             * Just accept all defaults and click through the pages to complete the installation
         1. Run the GRIP installer: `GRIP-*.exe` 
             * Accept any default installation options
             * Note that the GRIP tool is automatically launched after installation
             * Quit out of GRIP before continuing
         1. Run the CTRE Phoenix installer: `CTRE Phoenix Framework *.exe` 
-            * De-select the Hero C# option, leaving Lifeboat and the roboRIO-FRC options enabled
+            * De-select the Hero C# and LabView options, leaving the others enabled
             * This provides support for the Talon SRX motor controllers
         1. Run the Spark Max installer: `spark-max-client-setup-*.exe` 
             * Includes a utility and libraries for the Spark Max motor controller
