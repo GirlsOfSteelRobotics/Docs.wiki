@@ -15,7 +15,27 @@ The official FIRST documentation for installing the FRC programming tools is a b
 
 1. Follow the steps specific to your platform of choice
     1. macOS (the red pill)
-        1. First step here
+        1. Open the `Mac` folder on the USB drive
+            * There's no need to make a copy of the folder unless others are waiting for a flash drive
+        1. Drag `Visual Studio Code` to your Applications folder
+            * As a shortcut, you can drop it on the `Applications alias` found in the Mac folder
+            * If prompted, choose to `Replace` any older version
+        1. Drag `GRIP` to your Applications folder, same as above
+        1. Launch (double-click) the `WPILib-Installer.command` script
+            * A Terminal window will open to show the progress as the script runs
+            * Confirm there aren't any error messages; If so, show them to Joe
+            * Close the Terminal window after you see the `[Process completed]` message
+            * If you see an error "cannot be opened because the developer cannot be verified", take these steps:
+                * Open `System Preferences` from the Apple menu
+                * Go to the `Security & Privacy` preference pane
+                * Switch to the `General` tab
+                * Click the `Open Anyway` button, if present
+                * Back in the error dialog, click `Cancel`
+                * Let the install script finish, but be sure to run it again to complete any canceled steps
+        1. Launch (double-click) the `CTRE-Installer.command` script
+            * A Terminal window will open to show the progress as the script runs
+            * Confirm there aren't any error messages; If so, show them to Joe
+            * Close the Terminal window after you see the `[Process completed]` message
 
     1. Windows (the blue pill)
         1. On Windows, ... _need to fill in details on a good Git package for Windows. Maybe https://git-scm.com/download/win?_
