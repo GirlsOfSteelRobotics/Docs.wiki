@@ -1,23 +1,24 @@
-# Local Setup Process for FRC Programmers
+# Setup Process for FRC Programmers
 
 Joseph Jackson
 
-The official FIRST documentation for installing Java, Eclipse, and the FRC plug-ins is a bit convoluted so the steps relevant to Java programmers are summarized below. If these instructions aren't clear enough, feel free to use the official docs instead:  
-  * You shouldn't need these links; let Joe know if the summary below is missing something
-  * <https://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java>
-  * <https://wpilib.screenstepslive.com/s/4485/m/13503/l/599670-installing-the-frc-2017-update-suite-all-languages>
+The official FIRST documentation for installing the FRC programming tools is a bit convoluted and time consuming. I've created a streamlined process for Girls of Steel by:
+  * downloading and unpacking all the files ahead of time,
+  * focusing only on Java and the third-party libraries we rely on,
+  * writing scripts to automate many of the steps on the Mac, and
+  * adding steps for using GitHub to share code.
+
+***
 
 1. Obtain a USB drive with all the installers
-    * **The instructions below point to download sites for each step, but it will save a lot of time to use the USB drive that has everything downloaded for you.** See Joe to borrow one. The contents are documented on the [[Software installers kept on USB Drive]] page.
+    * See Joe or the Programming Lead to borrow one. The contents of the drive are documented on the [[Software installers kept on USB Drive]] page.
 
-1. Create a personal GitHub account
-    * <http://github.com/>
-    * If you already have one for school, there's no need to create another
+1. Follow the steps specific to your platform of choice
+    1. macOS (the red pill)
+        1. First step here
 
-1. [OPTIONAL] Install the command line tool for Git:
-    * Note: I'm no longer recommending the [GitHub Desktop Client](https://desktop.github.com/) since the latest version doesn't include Git Shell or other command line tools
-    * On the Mac, open a Terminal window and run `xcode-select --install` and install the developer command line tools
-    * On Windows, ... _need to fill in details on a good Git package for Windows. Maybe https://git-scm.com/download/win?_
+    1. Windows (the blue pill)
+        1. On Windows, ... _need to fill in details on a good Git package for Windows. Maybe https://git-scm.com/download/win?_
 
 1. Install the latest Java SE Development Kit
     * NOTE: The Java Runtime Environment isn't enough! We need the full JDK to write Java programs.
@@ -111,23 +112,9 @@ The official FIRST documentation for installing Java, Eclipse, and the FRC plug-
     The Javadocs are also published by WPI at the following URL for access via a web browser. I'd recommend adding it as a bookmark now so you have it handy:  
    <http://first.wpi.edu/FRC/roborio/release/docs/java/>
 
-1. Fix build path errors
-
-    The projects imported in the step above might all show build path errors. If you see this issue, it can be fixed by creating a temporary project based on a WPIlib template. The process of creating a new project will define a set of build variables needed by all robot projects. Once created, the temporary project can be removed.
-
-    1. Create a temporary FRC Java project
-        1. From the File menu, choose New...
-        1. In the submenu, choose Project (NOT Java Project!)
-        1. Open WPILib Robot Java Development
-        1. Select Example Robot Java Project
-        1. Click Next >
-        1. The Select Example Project to Create wizard opens
-        1. Choose GearsBot, click Next >
-        1. Enter the Project Name "temp"
-        1. Click Finish
-        1. All (or at least most) of the errors should disappear after a minute
-    1. Now delete the "temp" project:
-        1. Right-click on "temp" 
-        1. Select Delete from the pop-up menu
-        1. IMPORTANT: enable the "Delete project contents on disk" option to clean up the unneeded files
-        1. Click OK
+1. Create a personal GitHub account
+    * <http://github.com/>
+    * If you already have one for school, there's no need to create another
+    * Ask Joe or the Programming Lead to invite your GitHub account to the Contributors team for Girls of Steel
+    * See your e-mail to accept the invitation
+    * You can now push changes to GitHub to share them with the rest of the team
