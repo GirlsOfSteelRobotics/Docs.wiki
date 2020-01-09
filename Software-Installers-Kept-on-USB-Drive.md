@@ -9,6 +9,7 @@
 | GIT-SCM | 2.24.1.2 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
 | NI FRC Update Suite | 2020.? | no | Y | [NI Download Site](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html) (Use the **Individual Offline Installers** link) |
+| Rev Robotics Color Sensor v3 Java Library | ? | Y | Y | Command/Ctrl-Shift-P _WPILib: Install new library (Online)_ from `http://revrobotics.com/content/sw/color-sensor-v3/sdk/REVColorSensorV3.json` |
 | Spark Max Client App | 2.0.0 (with fw 1.5.1) | no | Y | [Spark Max Software](https://www.revrobotics.com/sparkmax-software/#client-installation-instructions) |
 | Spark Max Java Library | 1.5.1 | Y | Y | Command/Ctrl-Shift-P _WPILib: Install new library (Online)_ from `https://www.revrobotics.com/content/sw/max/sdk/REVRobotics.json` |
 | Visual Studio Code | 1.41.1 | Y | no | Mac only! [VS Code Downloads](https://code.visualstudio.com/download) |
