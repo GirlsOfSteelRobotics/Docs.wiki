@@ -107,3 +107,6 @@ The official FIRST documentation for installing the FRC programming tools is a b
     * See your e-mail to accept the invitation
     * When finished, you can push changes to GitHub to share them with the rest of the team
     * VS Code will prompt you for your GitHub username and password the first time you push code
+
+1. Installing Third-Party Libraries
+    When using third-party hardware on the robot, the project needs to have the associated libraries installed. <Fill in more details here.>
