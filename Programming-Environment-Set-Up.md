@@ -79,7 +79,6 @@ The official FIRST documentation for installing the FRC programming tools is a b
         * On the Mac, Command-Shift-P
         * On Windows, Control-Shift-P
     1. In the palette, enter the command `WPILib: Set VS Code Java to FRC Home` and press return or select from the list of matching commands
-    1. Bring up the palette again and enter the command `WPILib: Set Team Number` followed by `3504` when prompted
 
 1. First-time import (clone) of projects from GitHub
     1. Run through this process once per season to establish access to this year's GitHub code repository
