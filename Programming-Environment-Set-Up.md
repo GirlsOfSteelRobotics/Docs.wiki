@@ -74,7 +74,7 @@ The official FIRST documentation for installing the FRC programming tools is a b
 1. [Mac & Windows] Essential VS Code settings
     1. Start `Visual Studio Code` if it's not already running
         * On the Mac, it is in Applications
-        * On Windows, you **must** use the desktop icon `FRC VS Code 2019` to start the correct version of VS Code
+        * On Windows, you **must** use the desktop icon `FRC VS Code 2020` to start the correct version of VS Code
     1. Bring up the Command Palette by pressing:
         * On the Mac, Command-Shift-P
         * On Windows, Control-Shift-P
