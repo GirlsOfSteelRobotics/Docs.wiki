@@ -8,6 +8,7 @@
 | FRC Radio Config Util | 20.0.0 | no | Y | [Radio config docs](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/radio-programming.html) |
 | GIT-SCM | 2.24.1.2 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
 | GRIP | 1.5.2 | Y | Y | [GRIP releases](https://github.com/WPIRoboticsProjects/GRIP/releases) |
+| Limelight Image Tool | 2020.1 | Y | no | [Limelight Etcher Flash Tool & Image](https://limelightvision.io/pages/downloads) |
 | NI FRC Update Suite | 2020.? | no | Y | [NI Download Site](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html) (Use the **Individual Offline Installers** link) |
 | Rev Robotics Color Sensor v3 Java Library | ? | Y | Y | Command/Ctrl-Shift-P _WPILib: Install new library (Online)_ from `http://revrobotics.com/content/sw/color-sensor-v3/sdk/REVColorSensorV3.json` |
 | Spark Max Client App | 2.1.1 (with fw 1.5.1) | no | Y | [Spark Max Software](https://www.revrobotics.com/sparkmax-software/#client-installation-instructions) |
