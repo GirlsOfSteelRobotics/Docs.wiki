@@ -70,7 +70,14 @@ The official FIRST documentation for installing the FRC programming tools is a b
             * This provides support for the Talon SRX motor controllers
         1. Run the Spark Max installer: `spark-max-client-setup-*.exe` 
             * Includes a utility and libraries for the Spark Max motor controller
-
+        1. (Optional) Install the Limelight firmware flashing tools
+            * You can skip this for personal laptops (unless you work with the Limelight often and want it)
+            * All team laptops should have this installed
+            * Run the USB Flash Driver installer (it's for the embedded Raspberry Pi): `rpiboot_setup.exe`
+            * Copy the Balena Etcher imaging tool to the laptop: `balenaEtcher-Portable-*.exe`
+              * You can leave it in your Downloads folder or create a new folder such as: `C:\Program Files\Balena Etcher\`
+              * Right-click on *your copy of* the balenaEtcher* file and create a shortcut to it on your Desktop
+            * Copy the latest image file to the same location on your laptop as the imaging tool: `LL_*_RELEASE.zip`
 1. [Mac & Windows] Essential VS Code settings
     1. Start `Visual Studio Code` if it's not already running
         * On the Mac, it is in Applications
