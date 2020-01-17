@@ -75,7 +75,7 @@ The official FIRST documentation for installing the FRC programming tools is a b
             * All team laptops should have this installed
             * Run the USB Flash Driver installer (it's for the embedded Raspberry Pi): `rpiboot_setup.exe`
             * Copy the Balena Etcher imaging tool to the laptop: `balenaEtcher-Portable-*.exe`
-              * You can leave it in your Downloads folder or create a new folder such as: `C:\Program Files\Balena Etcher\`
+              * You can leave it in your Downloads folder or create a new folder such as: `C:\Program Files\Limelight Image Tool\`
               * Right-click on *your copy of* the balenaEtcher* file and create a shortcut to it on your Desktop
             * Copy the latest image file to the same location on your laptop as the imaging tool: `LL_*_RELEASE.zip`
 1. [Mac & Windows] Essential VS Code settings
