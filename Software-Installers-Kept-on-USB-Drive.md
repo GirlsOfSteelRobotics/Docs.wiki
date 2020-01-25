@@ -14,7 +14,7 @@
 | Spark Max Client App | 2.1.1 (with fw 1.5.1) | no | Y | [Spark Max Software](https://www.revrobotics.com/sparkmax-software/#spark-max-client-application) |
 | Spark Max Java Library | 1.5.1 | Y | Y | Command/Ctrl-Shift-P _WPILib: Install new library (Online)_ from `https://www.revrobotics.com/content/sw/max/sdk/REVRobotics.json` |
 | Visual Studio Code | 1.41.1 | Y | no | Mac only! [VS Code Downloads](https://code.visualstudio.com/download) |
-| WPILib | 2020.1.2 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
+| WPILib | 2020.2.2 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases) |
 | WPILib-Installer | 1.0 | Y | no | [WPILib Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/WPILib-Installer.command) |
 
 
