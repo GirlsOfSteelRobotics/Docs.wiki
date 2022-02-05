@@ -2,7 +2,7 @@
 
 | Name | Version | Mac? | Win? | URL |
 | :--- | :------ | :--- | ---- | :-- |
-| CTRE Phoenix Framework | 5.21.1 | n | Y | [CTRE Phoenix Framework](https://store.ctr-electronics.com/software/) |
+| CTRE Phoenix Framework | 5.21.1 | no | Y | [CTRE Phoenix Framework](https://store.ctr-electronics.com/software/) |
 | CTRE Talon SRX Firmware | 22.0 | n/a | n/a | _Installed by the Phoenix package above to_<br>C:\Users\Public\Public Documents\FRC\ |
 | FRC Radio Config Util | 22.0.1 | no | Y | [Installer ZIP file](https://firstfrc.blob.core.windows.net/frc2022/Radio/FRC_Radio_Configuration_22_0_1.zip) |
 | GIT-SCM | 2.35.1.2 | no | Y | [GIT-SCM Downloads](https://git-scm.com/download/) |
