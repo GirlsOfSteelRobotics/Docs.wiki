@@ -12,8 +12,6 @@
 | NI FRC Update Suite | 2022 f1 | no | Y | [NI Download Site](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html#) (Use the **Individual Offline Installers** link) |
 | REV Hardware Client | 1.4.2 | no | Y | [Getting Started with the REV Hardware Client](https://docs.revrobotics.com/sparkmax/rev-hardware-client/getting-started-with-the-rev-hardware-client) |
 | WPILib | 2022.3.1 | Y | Y | [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases/) |
-| WPILib-Installer | 1.0 | Y | no | [WPILib Installer from this repository](https://github.com/GirlsOfSteelRobotics/Docs/blob/master/WPILib-Installer.command) |
-
 
 ## Helpful Commands
 
