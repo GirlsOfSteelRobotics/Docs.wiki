@@ -9,28 +9,6 @@ https://girlsofsteeldocs.readthedocs.io/
 ***
 The items below will be removed once we confirm they have been moved to ReadTheDocs or are no longer needed. (Most have already been moved.)
 
-## FRC Programming Help:
-
-* [FRC API](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
-
-    All the Javadocs for the WPI libraries used in FRC code
-
-* [[Debug mode]]
-
-    Using debug mode in Eclipse to debug (especially robot problems, but really anything)
-
-* [[Camera and Vision Processing]]
-
-    Notes on using computer vision to locate the reflective game markers
-
-* [[LIDAR-Lite Distance Sensor]]
-
-    Using the LIDAR-Lite distance sensor with the FRC roboRIO
-
-* [[Tuning PID and Related Parameters]]
-
-    How to estimate and tune closed-loop control parameters for Talon SRX motor controllers
-
 ## Electronics Hardware:
 
 * [Status Light Quick Reference](https://wpilib.screenstepslive.com/s/4485/m/24166/l/144972-status-light-quick-reference)
