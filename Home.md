@@ -9,18 +9,6 @@ https://girlsofsteeldocs.readthedocs.io/
 ***
 The items below will be removed once we confirm they have been moved to ReadTheDocs or are no longer needed. (Most have already been moved.)
 
-## Electronics Hardware:
-
-* [Status Light Quick Reference](https://wpilib.screenstepslive.com/s/4485/m/24166/l/144972-status-light-quick-reference)
-
-    What do all those blinky lights really mean? Find out here.
-
-* [[Robot Directionality and Motor Wiring]]
-
-    Conventions for wiring motors, assigning Talon IDs, deciding when to invert motors, and more
-
-* [ Help with NavX board -- gyro](http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/)
-
 ## Git 
 
 * [[How to Write Commit Messages]]
